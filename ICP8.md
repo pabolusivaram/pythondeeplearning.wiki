@@ -1,7 +1,7 @@
 * Venkata Sivaram Pabolu        - 17
 
 *Github*: https://github.com/pabolusivaram/pythondeeplearning/tree/master/ICP8     
-*Video Link*:https://www.youtube.com/watch?v=eaHlpXUpvOM
+*Video Link*:https://www.loom.com/share/983d06f6d16a4ecd81922619f3997468
 
 ## 1.Adding more Dense layers to the existing code and checking the changes in accuracy.
 
