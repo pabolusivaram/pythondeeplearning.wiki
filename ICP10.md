@@ -4,7 +4,7 @@
 
 Github: https://github.com/pabolusivaram/pythondeeplearning/tree/master/ICP10
 
-Video Link:
+Video Link:https://www.loom.com/share/e92e8e3712ef4fbd883241c3ab495820
 
 ## Task 1:
 ### In the code provided there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
