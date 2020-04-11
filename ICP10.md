@@ -26,12 +26,8 @@ Video Link:
 ![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/10.png)
 ## Bonus Task 1:
 ### Predict over one sample of data and check what will be the prediction for that
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/11.png)
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/12.png)
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/13.png)
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/14.png)
+
 ## Bonus Task 2:
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/15.png)
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/16.png)
+
 ### Plot loss and accuracy in Tensorboard
 ![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/ICP10/screenshots/tensorboard_output.png)
