@@ -1,10 +1,13 @@
 Lab 2 Report
-Team Members:
-Aditya Velugula
-Chakradar Chinnam
-Venkata Sivaram Pabolu
 
-**INTRODUCTION:**
+# Team Members:
+### Aditya Velugula:28
+
+### Chakradar Chinnam:03
+
+### Venkata Sivaram Pabolu:17
+
+****INTRODUCTION**:**
 Neural networks, a beautiful biologically-inspired programming paradigm which enables a computer to learn from observational data. Deep learning, a powerful set of techniques for learning in neural networks. Neural networks and deep learning currently provide the best solutions to many problems in image recognition, speech recognition, and natural language processing. In this report we will apply some concepts deep learning and neural network like Logistic Regression, CNN, LSTM, RNN, autoencoder etc, to solve below problems.
 
 **OBJECTIVE:**
