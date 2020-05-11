@@ -1,6 +1,10 @@
-Lab 2 Report
+Lab 2 Report:
 
-# Team Members:
+## Video Links:
+For Task1,2,3:https://www.loom.com/share/5513000b5c2c4835a6fbbd1d72c8fdab
+For Task 4,5,6,7:https://www.loom.com/share/833aabecb9f2496a8b00e39c69ca063f
+
+## Team Members:
 ### Aditya Velugula:28
 
 ### Chakradar Chinnam:03
@@ -224,7 +228,7 @@ Steps:
 
 **Output:**
 ![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/Lab2/sceenshots/task-7%20output-1.png)
-![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/Lab2/sceenshots/task-7%20output-1.png)
+![](https://github.com/pabolusivaram/pythondeeplearning/blob/master/Lab2/sceenshots/task-7%20output-2.png)
 
 **CONCLUSION:**
 We learned how to apply deep learning concepts and algorithms to draw beautiful insights from data and predict the output. By performing all the tasks we got hands on experience on Python and deep learning concepts.
